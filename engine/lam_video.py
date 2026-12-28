@@ -291,13 +291,35 @@ def arrow(x0, y0, x1, y1, color=(70, 66, 62), width=9, bend=0.2):
     return it
 
 
+def net_ve(lum, alpha):
+    """Phần được vẽ bằng nét đen. Mảng màu tối rộng (áo xanh đậm, quần sẫm) không phải là nét:
+    bỏ ra để hình phác không thành khối đen, chỉ giữ viền và mảng đen thật (tóc)."""
+    m = (alpha > 120) & (lum < 100)
+    toi = (m & (lum >= 30)).astype(np.uint8)
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))
+    mang = cv2.morphologyEx(toi, cv2.MORPH_OPEN, k)
+    if mang.sum() < 0.04 * max(1, (alpha > 120).sum()):
+        return m
+    lan = cv2.dilate(mang, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))) > 0
+    return m & ~(lan & (lum >= 30))
+
+
+def hinh_tai_len(name):
+    """Hình người dùng tải lên qua Kho ảnh (xu_ly_kho.py ghi 'moi': true)."""
+    try:
+        with open(A + 'kho/_tu_khoa.json', encoding='utf-8') as f:
+            return bool(json.load(f).get(name, {}).get('moi'))
+    except (OSError, ValueError):
+        return False
+
+
 def kho_items(name, box=600, color=False):
     im = Image.open(A + 'kho/' + name + '.png').convert('RGBA')
     k = min(box / im.width, (box - 40) / im.height)
     im = im.resize((int(im.width * k), int(im.height * k)), Image.LANCZOS)
     a = np.asarray(im).copy()
     lum = a[:, :, :3].astype(np.int32).mean(axis=2)
-    m = (a[:, :, 3] > 120) & (lum < 100)
+    m = net_ve(lum, a[:, :, 3]) if hinh_tai_len(name) else (a[:, :, 3] > 120) & (lum < 100)
     lay = a.copy(); lay[:, :, :3] = INK; lay[:, :, 3] = np.where(m, 255, 0).astype(np.uint8)
     rev, pen = stroke.plan(m, 'img', unit=40) or (np.zeros(m.shape, np.float32), np.array([[0, 0, 0], [1, 0, 0]], np.float32))
     out = [Item(lay, 0, 0, np.where(m, rev, np.inf).astype(np.float32), pen, weight=2.2)]

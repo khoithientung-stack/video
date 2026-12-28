@@ -3582,5 +3582,126 @@
    "học tốt",
    "tương lai tốt"
   ]
+ },
+ "chong_nhin_anh_cuoi": {
+  "ten": "chồng nhìn ảnh cưới",
+  "tu_khoa": [
+   "chồng nhìn ảnh cưới",
+   "ảnh cưới",
+   "phản bội",
+   "người mình yêu"
+  ],
+  "moi": true
+ },
+ "vo_chong_noi_chuyen": {
+  "ten": "vợ chồng nói chuyện",
+  "tu_khoa": [
+   "vợ chồng nói chuyện",
+   "đối diện",
+   "nói chuyện nghiêm túc",
+   "đối chất"
+  ],
+  "moi": true
+ },
+ "con_giua_bo_me": {
+  "ten": "con giữa bố mẹ",
+  "tu_khoa": [
+   "con giữa bố mẹ",
+   "bắt con chọn",
+   "cha mẹ cãi nhau",
+   "con cái tổn thương"
+  ],
+  "moi": true
+ },
+ "chong_keo_vali": {
+  "ten": "chồng kéo vali",
+  "tu_khoa": [
+   "chồng kéo vali",
+   "buông tay",
+   "rời đi",
+   "ly hôn"
+  ],
+  "moi": true
+ },
+ "chong_ngoi_ben_cua_so": {
+  "ten": "chồng ngồi bên cửa sổ",
+  "tu_khoa": [
+   "chồng ngồi bên cửa sổ",
+   "đêm khuya",
+   "suy tư",
+   "cô đơn"
+  ],
+  "moi": true
+ },
+ "chong_om_dau_guc_nga": {
+  "ten": "chồng ôm đầu gục ngã",
+  "tu_khoa": [
+   "chồng ôm đầu gục ngã",
+   "gục ngã",
+   "sụp đổ",
+   "tuyệt vọng"
+  ],
+  "moi": true
+ },
+ "chong_lau_nuoc_mat": {
+  "ten": "chồng lau nước mắt",
+  "tu_khoa": [
+   "chồng lau nước mắt",
+   "khóc",
+   "nước mắt",
+   "nỗi đau"
+  ],
+  "moi": true
+ },
+ "chong_nham_mat_hit_tho": {
+  "ten": "chồng nhắm mắt hít thở",
+  "tu_khoa": [
+   "chồng nhắm mắt hít thở",
+   "bình tĩnh",
+   "bình tâm",
+   "giữ mình"
+  ],
+  "moi": true
+ },
+ "bo_om_con_gai": {
+  "ten": "bố ôm con gái",
+  "tu_khoa": [
+   "bố ôm con gái",
+   "thương con",
+   "ôm con",
+   "các con"
+  ],
+  "moi": true
+ },
+ "chong_tam_su_voi_ban": {
+  "ten": "chồng tâm sự với bạn",
+  "tu_khoa": [
+   "chồng tâm sự với bạn",
+   "chia sẻ",
+   "tâm sự",
+   "tìm người đáng tin"
+  ],
+  "moi": true
+ },
+ "vo_chong_nam_tay": {
+  "ten": "vợ chồng nắm tay",
+  "tu_khoa": [
+   "vợ chồng nắm tay",
+   "làm lành",
+   "tha thứ",
+   "hàn gắn",
+   "bắt đầu lại"
+  ],
+  "moi": true
+ },
+ "chong_nhin_mat_troi_moc": {
+  "ten": "chồng nhìn mặt trời mọc",
+  "tu_khoa": [
+   "chồng nhìn mặt trời mọc",
+   "tương lai",
+   "phía trước",
+   "hy vọng"
+  ],
+  "moi": true
  }
 }
