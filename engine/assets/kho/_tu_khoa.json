@@ -2220,16 +2220,6 @@
   ],
   "lo": 62
  },
- "ap_luc_hoc_tap": {
-  "ten": "Căng thẳng áp lực học tập",
-  "tu_khoa": [
-   "căng thẳng",
-   "học tập",
-   "áp lực",
-   "mệt mỏi"
-  ],
-  "lo": 63
- },
  "tam_su_ban_than": {
   "ten": "Tâm sự với bạn thân",
   "tu_khoa": [
