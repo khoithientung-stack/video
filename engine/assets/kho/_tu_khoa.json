@@ -1499,16 +1499,6 @@
   ],
   "lo": 40
  },
- "an_toi_cung_ban": {
-  "ten": "Ăn tối cùng bạn",
-  "tu_khoa": [
-   "bạn bè",
-   "ăn tối",
-   "sinh hoạt",
-   "du học"
-  ],
-  "lo": 41
- },
  "sinh_nhat_xa_nha": {
   "ten": "Sinh nhật xa nhà",
   "tu_khoa": [
