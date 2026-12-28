@@ -218,7 +218,7 @@ def pick_image(block, used=(), school=None):
         if sc > score:
             best, score = name, sc
     if best is None:
-        for name in ('tu_van_giai_thich', 'ho_so_du_hoc', 'hoc_tieng_han'):
+        for name in ('bong_den_y_tuong', 'la_ban_dinh_huong'):
             if name in idx:
                 return name
         return next(iter(idx))
