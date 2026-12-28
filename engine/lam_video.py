@@ -295,7 +295,7 @@ def net_ve(lum, alpha):
     """Phần được vẽ bằng nét đen. Mảng màu tối rộng (áo xanh đậm, quần sẫm) không phải là nét:
     bỏ ra để hình phác không thành khối đen, chỉ giữ viền và mảng đen thật (tóc)."""
     m = (alpha > 120) & (lum < 100)
-    toi = (m & (lum >= 30)).astype(np.uint8)
+    toi = ((alpha > 120) & (lum >= 30) & (lum < 104)).astype(np.uint8)      # quá 100 một chút: màu nâu dao động quanh 100 sẽ thành lấm tấm
     k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))
     mang = cv2.morphologyEx(toi, cv2.MORPH_OPEN, k)
     if mang.sum() < 0.04 * max(1, (alpha > 120).sum()):

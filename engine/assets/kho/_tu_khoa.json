@@ -249,5 +249,95 @@
    "hy vọng"
   ],
   "moi": true
+ },
+ "vo_chong_cai_nhau": {
+  "ten": "vợ chồng cãi nhau",
+  "tu_khoa": [
+   "vợ chồng cãi nhau",
+   "cãi nhau",
+   "to tiếng",
+   "nóng giận",
+   "cãi vã"
+  ],
+  "moi": true
+ },
+ "vo_khoc_mot_minh": {
+  "ten": "vợ khóc một mình",
+  "tu_khoa": [
+   "vợ khóc một mình",
+   "vợ khóc",
+   "tủi thân",
+   "chịu đựng",
+   "người vợ"
+  ],
+  "moi": true
+ },
+ "vo_chong_quay_lung": {
+  "ten": "vợ chồng quay lưng",
+  "tu_khoa": [
+   "vợ chồng quay lưng",
+   "im lặng",
+   "chiến tranh lạnh",
+   "xa cách",
+   "lạnh nhạt"
+  ],
+  "moi": true
+ },
+ "chong_xin_loi_vo": {
+  "ten": "chồng xin lỗi vợ",
+  "tu_khoa": [
+   "chồng xin lỗi vợ",
+   "xin lỗi",
+   "hối lỗi",
+   "nhận sai",
+   "lời xin lỗi"
+  ],
+  "moi": true
+ },
+ "ca_nha_an_com": {
+  "ten": "cả nhà ăn cơm",
+  "tu_khoa": [
+   "cả nhà ăn cơm",
+   "bữa cơm",
+   "ăn cơm",
+   "hạnh phúc",
+   "mái ấm",
+   "sum họp"
+  ],
+  "moi": true
+ },
+ "ong_ba_choi_voi_chau": {
+  "ten": "ông bà chơi với cháu",
+  "tu_khoa": [
+   "ông bà chơi với cháu",
+   "ông bà",
+   "bố mẹ chồng",
+   "nội ngoại",
+   "tuổi già"
+  ],
+  "moi": true
+ },
+ "vo_chong_lo_tien": {
+  "ten": "vợ chồng lo tiền",
+  "tu_khoa": [
+   "vợ chồng lo tiền",
+   "tiền bạc",
+   "tiền nong",
+   "nợ nần",
+   "chi tiêu",
+   "hóa đơn"
+  ],
+  "moi": true
+ },
+ "me_om_con_gai": {
+  "ten": "mẹ ôm con gái",
+  "tu_khoa": [
+   "mẹ ôm con gái",
+   "mẹ và con",
+   "người mẹ",
+   "nuôi con",
+   "yêu thương con"
+  ],
+  "moi": true
  }
 }
