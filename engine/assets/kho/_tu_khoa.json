@@ -449,16 +449,6 @@
   ],
   "lo": 12
  },
- "cho_ket_qua_visa_lo_lang": {
-  "ten": "Lo lắng chờ kết quả visa",
-  "tu_khoa": [
-   "chờ đợi",
-   "VISA",
-   "kết quả",
-   "lo lắng"
-  ],
-  "lo": 12
- },
  "lich_hen_nop_ho_so": {
   "ten": "Lịch hẹn nộp hồ sơ",
   "tu_khoa": [
