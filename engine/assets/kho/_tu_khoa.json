@@ -339,5 +339,50 @@
    "yêu thương con"
   ],
   "moi": true
+ },
+ "chong_len_xem_dien_thoai": {
+  "ten": "chồng lén xem điện thoại",
+  "tu_khoa": [
+   "chồng lén xem điện thoại",
+   "tin nhắn",
+   "xóa tin nhắn",
+   "che giấu",
+   "giấu giếm",
+   "lén lút"
+  ],
+  "moi": true
+ },
+ "vo_cho_com": {
+  "ten": "vợ chờ cơm",
+  "tu_khoa": [
+   "vợ chờ cơm",
+   "chờ chồng",
+   "chờ cơm",
+   "chờ bạn trở về",
+   "đợi chồng"
+  ],
+  "moi": true
+ },
+ "binh_vo_ghep_lai": {
+  "ten": "bình vỡ ghép lại",
+  "tu_khoa": [
+   "bình vỡ ghép lại",
+   "niềm tin",
+   "vết nứt",
+   "vỡ tan",
+   "rạn nứt"
+  ],
+  "moi": true
+ },
+ "vo_phat_hien_tin_nhan": {
+  "ten": "vợ phát hiện tin nhắn",
+  "tu_khoa": [
+   "vợ phát hiện tin nhắn",
+   "bị phát hiện",
+   "phát hiện ra",
+   "bị lừa dối",
+   "dối trá"
+  ],
+  "moi": true
  }
 }
