@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HD Vẽ Tay – Du Học Hải Dương</title>
+<title>Vẽ Tay – Lặng Mà Sâu</title>
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="/icon-180.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -96,7 +96,7 @@
 </head>
 <body>
 <div id="login" class="card hide">
-  <h2>HD Vẽ Tay – Du Học Hải Dương</h2>
+  <h2>Vẽ Tay – Lặng Mà Sâu</h2>
   <label>Mật khẩu</label>
   <input type="password" id="pw" autocomplete="current-password">
   <p><button class="btn" onclick="login()">Vào</button> <span id="loginMsg" class="muted"></span></p>
@@ -119,7 +119,7 @@
   <section id="tab-lam">
     <div class="card">
       <h2><span>1</span>Viết kịch bản bằng AI</h2>
-      <p class="muted">Nội dung chuẩn là quan trọng nhất. Dán thông tin chính thức anh có (trang web trường, thông báo của cơ quan nhà nước...), chọn độ dài, chép câu lệnh rồi dán vào ChatGPT hoặc Gemini.</p>
+      <p class="muted">Nội dung chuẩn là quan trọng nhất. Gõ chủ đề, thêm câu chuyện hoặc ý anh muốn nói (nếu có), chọn độ dài, chép câu lệnh rồi dán vào ChatGPT hoặc Gemini.</p>
       <details id="hotBox" style="margin-bottom:6px">
         <summary><b>Học từ video hot của kênh khác</b> (chép lời rồi viết lại của mình)</summary>
         <p class="muted">Dán link TikTok/Facebook/YouTube để lấy lời, hoặc tự dán lời vào ô. Chỉ học ý tưởng: AI sẽ viết mới hoàn toàn, kiểm tra lại số liệu, bỏ lời quảng cáo của bên kia.</p>
@@ -130,8 +130,8 @@
       </details>
       <label>Loại video</label>
       <div class="row" id="kinds">
-        <button class="chip on" data-kind="kienthuc">Kiến thức du học</button>
-        <button class="chip" data-kind="truong">Giới thiệu trường</button>
+        <button class="chip on" data-kind="kienthuc">Hôn nhân gia đình</button>
+        <button class="chip hide" data-kind="truong">Giới thiệu trường</button>
       </div>
       <div id="schoolBox" class="hide" style="margin-top:8px">
         <label>Trường</label>
@@ -160,7 +160,7 @@
         </details>
       </div>
       <label>Chủ đề video</label>
-      <input type="text" id="topic" placeholder="Ví dụ: TOPIK 4 được miễn chứng minh tài chính">
+      <input type="text" id="topic" placeholder="Ví dụ: Vợ chồng trẻ nên giữ tiền chung hay riêng?">
       <label>Độ dài</label>
       <div class="row" id="lens">
         <button class="chip" data-len="30">30 giây</button>
@@ -173,8 +173,8 @@
         <input type="number" id="lenMin" min="0.5" max="15" step="0.5" value="5" style="width:110px" oninput="preview()"> <span>phút</span>
       </div>
       <p class="muted">Độ dài này chỉ để AI biết nên viết bao nhiêu Ô. Video thật dài đúng theo kịch bản: dài bao nhiêu thì video dài bấy nhiêu, máy không cắt hay kéo dãn.</p>
-      <label>Thông tin chính thức anh có (dán nguyên văn + link nguồn)</label>
-      <textarea id="facts" placeholder="Dán nội dung thông báo, trang web trường, kèm đường link..."></textarea>
+      <label>Câu chuyện, ý chính hoặc nguồn anh có (không bắt buộc)</label>
+      <textarea id="facts" placeholder="Kể vài dòng chuyện thật, ý muốn nhắn, hoặc dán bài viết kèm đường link..."></textarea>
       <p class="row">
         <button class="btn" id="aiBtn" onclick="aiWrite()">Claude viết kịch bản <small style="opacity:.75;font-weight:400">(cần khoá API)</small></button>
         <button class="btn or" onclick="copyPrompt()">Chép câu lệnh</button>
@@ -243,7 +243,7 @@
       </details>
       <label>Tô màu hình</label>
       <div class="tabs3"><button class="chip on" id="mauIt" type="button" onclick="mauSet('it')">2 ô điểm nhấn</button><button class="chip" id="mauHet" type="button" onclick="mauSet('het')">Tất cả các ô</button></div>
-      <label>Hotline hiện ở ô cuối video (dưới chữ "Inbox Du Học Hải Dương") và trong bài đăng</label>
+      <label>Hotline hiện ở ô cuối video (dưới chữ "Theo dõi Lặng Mà Sâu") và trong bài đăng, để trống nếu không cần</label>
       <input type="text" id="phone" placeholder="VD: Hotline/Zalo: 09xx xxx xxx" onchange="localStorage.setItem('hdvt_contact', this.value)">
       <label style="display:flex;gap:10px;align-items:flex-start;color:#333;font-size:15px;margin-top:12px"><input type="checkbox" id="cta" checked onchange="localStorage.setItem('hdvt_cta', this.checked ? '1' : '0')" style="width:auto"> Cuối video: hiện lần lượt 4 biểu tượng tim · lưu · chia sẻ · theo dõi kèm tiếng "tách", và đọc câu "Thả tim, lưu video và theo dõi kênh…" nếu kịch bản chưa có</label>
       <p><button class="btn" id="go" onclick="make()">Tạo video</button></p>
@@ -314,35 +314,32 @@
 </div>
 
 <script>
-const SAMPLE = `TIÊU ĐỀ: TOPIK 4 khỏi chứng minh tài chính?
-NGUỒN: Bộ Tư pháp Hàn Quốc – thông báo về visa du học sinh
+const SAMPLE = `TIÊU ĐỀ: 3 câu đừng nói khi vợ chồng cãi nhau
+NGUỒN: Góc nhìn của kênh Lặng Mà Sâu
 
-TOPIK 4 | khỏi chứng minh tiền?
-Có TOPIK cấp bốn, sắp không cần chứng minh tài chính khi xin visa du học Hàn?
+3 câu đừng nói | khi đang giận @cam_thay_co_don
+Có ba câu, lúc giận nói ra rất nhanh, mà người kia nhớ rất lâu.
 
-Bộ Tư pháp Hàn công bố | 7/10/2026 @visa_d_2_hoac_d_10
-Bộ Tư pháp Hàn Quốc đã công bố kế hoạch đổi visa cho du học sinh.
+1. Lúc nào anh cũng thế | = xóa hết điều tốt @buon_vi_diem_thap
+Một: lúc nào anh cũng thế. Nghe câu này, mọi điều tốt người ta từng làm như bị xóa hết.
 
-1. Miễn chứng minh | tài chính @so_tiet_kiem_ngan_hang
-Một: người có TOPIK cấp bốn được miễn chứng minh tài chính khi xin visa du học.
+Nói lại thế này | chỉ một việc, hôm nay @hoc_sinh_viet_binh_luan
+Thử đổi thành: hôm nay anh về muộn mà không nhắn, em lo.
 
-2. Làm thêm | = tiếng Hàn + điểm học
-Hai: điều kiện làm thêm sẽ xét theo trình độ tiếng Hàn và điểm học do trường xác nhận.
+2. Vợ người ta thì... | = so sánh @hoc_sinh_co_don
+Hai: vợ nhà người ta thì thế này thế kia. Bị đem ra so sánh, ai cũng chỉ muốn im lặng.
 
-3. 1 đến 3 năm | visa tìm việc
-Ba: visa tìm việc sau tốt nghiệp cho ở từ một đến ba năm, tuỳ tiếng Hàn và mức chuẩn bị.
+3. Thế thì bỏ đi | = lời dọa @hoc_sinh_lo_lang
+Ba: thế thì bỏ nhau đi. Nói để dọa thôi, nhưng người nghe sẽ thấy nhà mình không còn chắc chắn.
 
-Siết chặt | tiền cọc tăng
-Đi kèm là siết chặt: mở rộng tiền đặt cọc du học với các nước có nguy cơ cư trú trái phép cao.
+Đang nóng quá? | hẹn giờ nói tiếp @dong_ho_bao_thuc
+Nếu đang nóng quá, hãy hẹn nhau: để tối ăn cơm xong, mình nói tiếp.
 
-Áp dụng khi nào? | nửa cuối năm nay
-Bộ cho biết phần tự làm được sẽ áp dụng từ nửa cuối năm nay, nhưng chưa nêu ngày cụ thể.
+Đừng bỏ đi | mà không nói gì @tam_su_ban_than
+Im lặng để bình tĩnh thì được. Im lặng để phạt nhau thì càng xa nhau.
 
-Có TOPIK sớm | = hồ sơ càng có lợi
-Vì vậy, có TOPIK càng sớm thì làm hồ sơ càng có lợi.
-
-Bạn có TOPIK cấp mấy? | Comment hoặc inbox nhé! @logo
-Bạn đang có TOPIK cấp mấy? Comment nhé, hoặc inbox Du Học Hải Dương để được tư vấn lộ trình.`;
+Bạn nhớ câu nào nhất? | Kể dưới bình luận nhé @logo
+Câu nào từng làm bạn buồn lâu nhất? Kể dưới bình luận, và theo dõi Lặng Mà Sâu để xem tiếp nhé.`;
 
 const $ = id => document.getElementById(id);
 let LEN = 60, KHO = null, PA = {}, PA_RX = null;
@@ -431,15 +428,16 @@ function lenSeconds() { return LEN || Math.max(20, Math.round((+$('lenMin').valu
 
 // ---------------- câu lệnh cho AI ----------------
 const RULES = `QUY TẮC NỘI DUNG (bắt buộc):
-1. BẬT TÌM KIẾM WEB. Mở và đọc trực tiếp trang nguồn chính thức (website trường, Bộ Giáo dục, Bộ Tư pháp, Văn phòng Kinh tế Văn hoá Đài Bắc, Đại sứ quán, Cục Xuất nhập cảnh...). Không dùng trí nhớ cho con số.
-2. Mỗi con số, ngày tháng, số tiền, điều kiện trong kịch bản phải có trong trang bạn đã mở. Không có thì bỏ hẳn, không đoán, không làm tròn khác đi.
-3. Ưu tiên thông tin mới nhất; nếu trang không ghi năm áp dụng thì nói rõ trong phần KIỂM TRA.
-4. Văn nói tự nhiên, câu ngắn, thân thiện với học sinh và phụ huynh. Không hứa hẹn kiểu "chắc chắn đỗ", "100% miễn phí".
-5. Ô đầu là câu hỏi hoặc điều bất ngờ gây tò mò ngay 3 giây đầu. Ô cuối là lời kêu gọi comment hoặc inbox Du Học Hải Dương.
+1. Chủ đề là đời sống vợ chồng và gia đình Việt Nam. Viết từ tình huống cụ thể ai cũng gặp (bữa cơm, tiền nong, về muộn, chuyện hai bên nội ngoại, chăm con), không nói lý thuyết chung chung.
+2. Không bịa số liệu, không viết "nghiên cứu cho thấy", "chuyên gia nói", "90% cặp đôi". Muốn dùng con số, nghiên cứu hay lời chuyên gia thì BẬT TÌM KIẾM WEB, mở và đọc trang gốc, ghi link ở NGUỒN. Không tìm được thì bỏ.
+3. Nói tới pháp luật (kết hôn, ly hôn, chia tài sản, quyền nuôi con, cấp dưỡng, bạo lực gia đình) thì phải mở văn bản đang có hiệu lực trên trang nhà nước Việt Nam, ghi tên luật, số điều và link. Không chắc thì bỏ, và nói rõ đây là thông tin chung, không thay cho luật sư.
+4. Công bằng với cả chồng và vợ, nội và ngoại. Không dạy đời, không chế giễu, không cổ vũ kiểm soát, trả đũa hay thử lòng nhau. Không khuyên ai phải nhịn khi bị đánh hoặc đe dọa: trường hợp đó khuyên tìm nơi an toàn và người giúp đỡ. Không chẩn đoán bệnh tâm lý.
+5. Văn nói tự nhiên, câu ngắn, giọng trầm ấm như tâm sự, đọc xong thấy nhẹ lòng và có một việc nhỏ làm được ngay hôm nay.
+6. Ô đầu là câu hỏi hoặc điều bất ngờ gây tò mò ngay 3 giây đầu. Ô cuối mời người xem kể chuyện của mình dưới bình luận và theo dõi Lặng Mà Sâu.
 
 ĐỊNH DẠNG (giữ đúng tuyệt đối; chữ thường; không markdown, không dấu * #, không emoji, không đánh số "Ô 1"):
 TIÊU ĐỀ: (một dòng)
-NGUỒN: (một dòng duy nhất: tên cơ quan + link; nhiều nguồn thì ngăn bằng dấu ;)
+NGUỒN: (một dòng duy nhất: tên nguồn + link, nhiều nguồn ngăn bằng dấu ; . Không dùng số liệu, luật hay nghiên cứu nào thì ghi: Góc nhìn của kênh Lặng Mà Sâu)
 (một dòng trống)
 CHỮ TO | chữ nhỏ
 Lời đọc của Ô, 1–2 câu.
@@ -449,14 +447,14 @@ Lời đọc của Ô, 1–2 câu.
 Không tự thêm @tên hình nào khác (phần mềm tự chọn hình), trừ @logo và 3 kiểu ô đặc biệt dưới đây. Lời đọc luôn nằm ở dòng riêng bên dưới dòng CHỮ TO | chữ nhỏ.
 
 3 KIỂU Ô ĐẶC BIỆT (dùng khi hợp nội dung, mỗi video 1–2 ô, mỗi dòng nội dung tối đa 30 ký tự):
-- So sánh 2 thứ (2 hệ, 2 nước, 2 visa): dòng đầu "CHỮ TO | chữ nhỏ @sosanh", tiếp theo dòng "- Cột trái | Cột phải" (tên 2 thứ), rồi 2–4 dòng "- Tiêu chí: giá trị trái | giá trị phải", cuối cùng là lời đọc.
-- Các bước theo thứ tự (thủ tục, quy trình): dòng đầu "CHỮ TO | chữ nhỏ @cacbuoc", tiếp theo 3–5 dòng "- Bước ...", rồi lời đọc.
-- Danh sách cần có (giấy tờ, điều kiện, đồ cần mang): dòng đầu "CHỮ TO | chữ nhỏ @danhsach", tiếp theo 3–5 dòng "- ...", rồi lời đọc.
+- So sánh 2 thứ (2 cách nói, 2 cách giữ tiền, trước và sau cưới): dòng đầu "CHỮ TO | chữ nhỏ @sosanh", tiếp theo dòng "- Cột trái | Cột phải" (tên 2 thứ), rồi 2–4 dòng "- Tiêu chí: giá trị trái | giá trị phải", cuối cùng là lời đọc.
+- Các bước theo thứ tự (cách làm lành, cách lập quỹ chung): dòng đầu "CHỮ TO | chữ nhỏ @cacbuoc", tiếp theo 3–5 dòng "- Bước ...", rồi lời đọc.
+- Danh sách (điều nên nói, việc nên làm, thói quen nhỏ): dòng đầu "CHỮ TO | chữ nhỏ @danhsach", tiếp theo 3–5 dòng "- ...", rồi lời đọc.
 
-Quy tắc chữ trên bảng: chữ to tối đa 18 ký tự, đặt con số hoặc từ khoá quan trọng nhất vào đây (ví dụ "40.000 Đài tệ"); chữ nhỏ tối đa 28 ký tự. Ý liệt kê thì bắt đầu dòng bằng "1. ", "2. ", "3. ". Không lặp ý giữa các Ô.
-Quy tắc lời đọc: viết số bằng chữ khi đọc (bốn mươi nghìn Đài tệ, ngày bảy tháng mười); tên trường nước ngoài viết kèm tên tiếng Việt nếu có.
+Quy tắc chữ trên bảng: chữ to tối đa 18 ký tự, đặt từ khoá quan trọng nhất vào đây (ví dụ "Đừng so sánh"); chữ nhỏ tối đa 28 ký tự. Ý liệt kê thì bắt đầu dòng bằng "1. ", "2. ", "3. ". Không lặp ý giữa các Ô.
+Quy tắc lời đọc: viết số bằng chữ khi đọc (hai triệu đồng, mười năm).
 
-Sau kịch bản, viết dòng "KIỂM TRA", rồi với MỖI con số/ngày tháng: ghi con số, link trang nguồn, và trích nguyên văn câu trong trang chứa con số đó (giữ nguyên tiếng Anh/Trung).
+Sau kịch bản, viết dòng "KIỂM TRA". Không dùng số liệu nào thì ghi "không có số liệu". Có thì với MỖI con số, điều luật, nghiên cứu: ghi con số, link trang nguồn, và trích nguyên văn câu trong trang chứa con số đó (giữ nguyên tiếng gốc).
 TRẢ VỀ toàn bộ (kịch bản và phần KIỂM TRA) trong MỘT khối mã, để dấu "- " đầu dòng không bị đổi. Sau dòng @sosanh, @cacbuoc, @danhsach viết các dòng "- " ngay, không để dòng trống.
 Trước khi trả lời, tự soát: đúng định dạng chưa, số Ô và độ dài đúng yêu cầu chưa, mọi con số đã có câu trích chưa.`;
 
@@ -589,13 +587,13 @@ function promptText() {
   const plan = `khoảng ${nice}: ${cells} Ô (${cells - 1} Ô nội dung + 1 Ô kết), tổng lời đọc khoảng ${words} tiếng` +
     (sec > 240 ? '. Video dài: chia nội dung thành các phần rõ ràng, mỗi phần khoảng 8 Ô (máy sẽ vẽ mỗi phần trên một bảng riêng)' : '');
   const facts = $('facts').value.trim();
-  return `Bạn là biên tập viên nội dung của trung tâm Du Học Hải Dương (du học Đài Loan và Hàn Quốc). Hãy viết kịch bản cho một video vẽ tay dọc (TikTok/Reels) về chủ đề: ${$('topic').value.trim() || '(chủ đề)'}.
+  return `Bạn là biên tập viên nội dung của kênh Lặng Mà Sâu (hôn nhân và gia đình, khẩu hiệu "Hiểu đời · Hiểu người · Hiểu mình"). Hãy viết kịch bản cho một video vẽ tay dọc (TikTok/Reels) về chủ đề: ${$('topic').value.trim() || '(chủ đề)'}.
 Độ dài: ${plan}.
 
 ${RULES}
 
 THÔNG TIN:
-${facts || '(chưa có — hãy dùng nguồn chính thức và ghi link)'}${schoolPart()}`;
+${facts || '(chưa có — hãy viết từ tình huống đời thường, không bịa số liệu)'}${schoolPart()}`;
 }
 async function aiWrite() {
   if (!$('topic').value.trim()) return alert('Gõ chủ đề video trước.');
@@ -606,10 +604,10 @@ async function aiWrite() {
   const sec = lenSeconds();
   const cells = Math.max(3, Math.round((sec - 4) / 5.6));
   const words = Math.round((sec - 4 - cells * 0.35) * 4.2 / 10) * 10;
-  const system = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm Du Học Hải Dương (du học Đài Loan và Hàn Quốc).\n\n${RULES}`;
-  const user = `Chủ đề: ${$('topic').value.trim()}\nĐộ dài: khoảng ${sec} giây = ${cells} Ô (gồm Ô kết), tổng lời đọc khoảng ${words} tiếng.\nThông tin/nguồn tôi có:\n${$('facts').value.trim() || '(không có — hãy tự tìm nguồn chính thức)'}${schoolPart()}`;
+  const system = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của kênh Lặng Mà Sâu (hôn nhân và gia đình Việt Nam).\n\n${RULES}`;
+  const user = `Chủ đề: ${$('topic').value.trim()}\nĐộ dài: khoảng ${sec} giây = ${cells} Ô (gồm Ô kết), tổng lời đọc khoảng ${words} tiếng.\nThông tin/nguồn tôi có:\n${$('facts').value.trim() || '(không có — hãy viết từ tình huống đời thường, không bịa số liệu)'}${schoolPart()}`;
   $('aiBtn').disabled = true;
-  $('copyMsg').innerHTML = '<span class="spin"></span>Claude đang tìm nguồn chính thức và viết (khoảng 1–2 phút)...';
+  $('copyMsg').innerHTML = '<span class="spin"></span>Claude đang viết (khoảng 1–2 phút)...';
   try {
     const j = await api('/api/viet', { method: 'POST', body: JSON.stringify({ system, user }) });
     $('script').value = j.script; preview();
@@ -619,7 +617,7 @@ async function aiWrite() {
   $('aiBtn').disabled = false;
 }
 async function copyGpt() {
-  const t = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của trung tâm Du Học Hải Dương (du học Đài Loan và Hàn Quốc). Người dùng sẽ gửi chủ đề, độ dài, và có thể kèm thông tin/link. Nhiệm vụ: trả về DUY NHẤT kịch bản đúng định dạng dưới đây để dán thẳng vào phần mềm, không chào hỏi, không giải thích thêm.
+  const t = `Bạn là biên tập viên kịch bản video vẽ tay (dọc 9:16, TikTok/Reels) của kênh Lặng Mà Sâu (hôn nhân và gia đình Việt Nam). Người dùng sẽ gửi chủ đề, độ dài, và có thể kèm thông tin/link. Nhiệm vụ: trả về DUY NHẤT kịch bản đúng định dạng dưới đây để dán thẳng vào phần mềm, không chào hỏi, không giải thích thêm.
 
 ĐỘ DÀI: giọng đọc khoảng 4 tiếng mỗi giây. 30 giây ≈ 5 Ô, 1 phút ≈ 10 Ô, 2 phút ≈ 20 Ô, 3 phút ≈ 31 Ô (đã gồm Ô kết). Mỗi Ô có lời đọc khoảng 18–24 tiếng.
 
@@ -931,26 +929,24 @@ async function saveVideo(id, btn, bia) {
 // ---------------- bài đăng TikTok / Facebook / YouTube ----------------
 function hashtags(text) {
   const t = khongDau(text);
-  const tags = ['#duhochaiduong'];
-  if (/dai loan|taiwan/.test(t)) tags.push('#duhocdailoan', '#taiwan');
-  if (/han quoc|korea|topik|tieng han/.test(t)) tags.push('#duhochanquoc', '#korea');
-  if (/hoc bong/.test(t)) tags.push('#hocbong');
-  if (/visa/.test(t)) tags.push('#visa');
-  if (/topik/.test(t)) tags.push('#topik');
-  if (/lam them|vua hoc vua lam/.test(t)) tags.push('#vuahocvualam');
-  tags.push('#duhoc');
+  const tags = ['#langmasau', '#honnhan', '#giadinh'];
+  if (/vo chong|chong|\bvo\b/.test(t)) tags.push('#vochong');
+  if (/me chong|nang dau|ben noi|ben ngoai/.test(t)) tags.push('#mechongnangdau');
+  if (/tien|chi tieu|tiet kiem/.test(t)) tags.push('#taichinhgiadinh');
+  if (/nuoi con|day con|con cai/.test(t)) tags.push('#nuoidaycon');
+  if (/ly hon/.test(t)) tags.push('#lyhon');
   return [...new Set(tags)];
 }
 function makePosts(scriptText) {
   const d = parse(scriptText || '');
   const bl = d.blocks.filter(b => !b.cta);
   const cta = d.blocks.find(b => b.cta);
-  const title = d.title || (bl[0] ? bl[0].big : 'Video du học');
-  const contact = (localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0912 434 666').trim();
+  const title = d.title || (bl[0] ? bl[0].big : 'Chuyện vợ chồng');
+  const contact = (localStorage.getItem('hdvt_contact') || '').trim();
   const tags = hashtags(scriptText);
   const hook = bl[0] ? bl[0].say : title;
   const points = bl.slice(1).map(b => (b.num ? b.num + '. ' : '✅ ') + b.big + (b.small ? ' – ' + b.small : ''));
-  const ctaLine = cta ? cta.say : 'Comment hoặc inbox Du Học Hải Dương để được tư vấn nhé!';
+  const ctaLine = cta ? cta.say : 'Theo dõi Lặng Mà Sâu để xem tiếp nhé!';
   const src = d.source ? 'Nguồn: ' + d.source : '';
   const tiktok = [hook, '', points.slice(0, 4).join('\n'), '', ctaLine, contact, '', tags.join(' ')].filter((x, i, a) => x !== '' || a[i - 1] !== '').join('\n').trim().slice(0, 2200);
   const facebook = [title.toUpperCase(), '', hook, '', points.join('\n'), '', '👉 ' + ctaLine, contact ? '📞 ' + contact : '', src ? '\n📌 ' + src : '', '', tags.join(' ')].filter(x => x !== null).join('\n').replace(/\n{3,}/g, '\n\n').trim();
@@ -966,7 +962,7 @@ function postsBox(scriptText, id) {
     <textarea id="pt-${id}">${escH(POSTS[id].tiktok)}</textarea>
     <p class="row"><button class="btn or" onclick="copyPost('${id}', this)">Chép bài</button></p>
     <label>SĐT / Zalo thêm vào mọi bài (lưu lại cho lần sau)</label>
-    <input type="text" value="${escH(localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0912 434 666')}" placeholder="VD: Hotline/Zalo 09xx xxx xxx" onchange="localStorage.setItem('hdvt_contact', this.value)">
+    <input type="text" value="${escH(localStorage.getItem('hdvt_contact') || '')}" placeholder="VD: Hotline/Zalo 09xx xxx xxx" onchange="localStorage.setItem('hdvt_contact', this.value)">
   </div>`;
 }
 function showPost(id, k, btn) {
@@ -1061,17 +1057,16 @@ async function nhacUpload() {
 
 // ---------------- kho ảnh: hình còn thiếu, câu lệnh vẽ, tải ảnh lên ----------------
 const MISS_MIN = 1.5;                         // điểm khớp dưới mức này = kịch bản chưa có hình hợp
-const STYLE_DRAW = `You will draw illustrations for whiteboard hand-drawn explainer videos of a Vietnamese study-abroad center (Du Học Hải Dương). Keep EVERY image in exactly this same style:
+const STYLE_DRAW = `You will draw illustrations for whiteboard hand-drawn explainer videos of a Vietnamese channel about marriage and family life (Lặng Mà Sâu). Keep EVERY image in exactly this same style:
 - Hand-drawn marker doodle, thick clean black outlines, simple flat colors only: royal blue #2046AA, red #D62632, orange #EE8014, light grey, natural skin tone. No shading, no gradients.
 - Plain pure white background. No floor shadow, no frame, no border.
 - NO text, NO letters, NO numbers, NO logos, NO watermark anywhere (signs and papers stay blank).
 - Subject centered, generous white space around.
 - Recurring characters (draw them the same every time):
-  * "Consultant man": young Vietnamese man, short neat black hair, royal blue polo shirt, dark trousers, red name badge on a red lanyard.
-  * "Consultant woman": young Vietnamese woman, long black ponytail with small orange bow, royal blue blouse, dark pencil skirt, red name badge.
-  * "Student Nam": Vietnamese teenage boy, short black hair, royal blue polo shirt, jeans, orange backpack.
-  * "Student Lan": Vietnamese teenage girl, black hair with orange bow, royal blue polo shirt, dark skirt.
-  * "Parents": Vietnamese mother (bun hair, purple blouse) and father (short hair, grey shirt), around 45 years old.
+  * "Husband": Vietnamese man around 32, short neat black hair, royal blue polo shirt, dark trousers.
+  * "Wife": Vietnamese woman around 30, long black hair tied low with a small orange bow, soft orange blouse, dark skirt.
+  * "Son": Vietnamese boy about 6, short black hair, light blue T-shirt. "Daughter": Vietnamese girl about 4, two pigtails, red dress.
+  * "Grandparents": Vietnamese grandmother (grey bun hair, purple blouse) and grandfather (grey hair, grey shirt), around 65 years old.
 - The ideas below are written in Vietnamese: understand the meaning and draw ONE clear scene or object that shows it (no words in the picture).`;
 const missGet = () => { try { return JSON.parse(localStorage.getItem('hdvt_miss') || '[]'); } catch (e) { return []; } };
 const missSet = a => localStorage.setItem('hdvt_miss', JSON.stringify(a.slice(0, 80)));
@@ -1227,11 +1222,11 @@ async function copyRemix() {
   const src = $('hotText').value.trim();
   if (src.length < 20) return alert('Chưa có lời video gốc.');
   const sec = lenSeconds(), cells = Math.max(3, Math.round((sec - 4) / 5.6));
-  const t = `Bạn là biên tập viên kịch bản video vẽ tay của Du Học Hải Dương. Dưới đây là LỜI CỦA MỘT VIDEO CỦA KÊNH KHÁC. Chỉ HỌC Ý TƯỞNG / CHỦ ĐỀ rồi VIẾT MỚI HOÀN TOÀN kịch bản của Du Học Hải Dương, khoảng ${sec} giây (${cells} Ô).
+  const t = `Bạn là biên tập viên kịch bản video vẽ tay của kênh Lặng Mà Sâu (hôn nhân và gia đình). Dưới đây là LỜI CỦA MỘT VIDEO CỦA KÊNH KHÁC. Chỉ HỌC Ý TƯỞNG / CHỦ ĐỀ rồi VIẾT MỚI HOÀN TOÀN kịch bản của Lặng Mà Sâu, khoảng ${sec} giây (${cells} Ô).
 - CẤM SAO CHÉP: không chép lại câu nào, không có cụm 6 chữ liên tiếp giống bài gốc. Câu mở khác hẳn, đổi thứ tự trình bày, đổi ví dụ, đổi cách kết.
 - Bỏ hết tên kênh, tên trung tâm, số điện thoại, link, lời quảng cáo của bên kia. Không nhắc tới video gốc.
-- Bài gốc có thông tin sai, phóng đại hoặc hứa hẹn kiểu môi giới (bao đậu visa, chắc chắn có việc...) thì KHÔNG lặp lại.
-- Mọi con số, quy định lấy từ bài gốc PHẢI kiểm tra trên trang chính thức (bật tìm kiếm web). Đúng thì dùng theo số chính thức, không thấy thì bỏ.
+- Bài gốc có thông tin sai, phóng đại hoặc hứa hẹn quá đà (chắc chắn giữ được chồng, đảm bảo hết cãi nhau...) thì KHÔNG lặp lại.
+- Mọi con số, quy định lấy từ bài gốc PHẢI kiểm tra trên trang gốc đáng tin (bật tìm kiếm web). Đúng thì dùng, không thấy thì bỏ.
 
 ${RULES}
 
@@ -1317,7 +1312,7 @@ async function start() {
   show('app'); buildIdx(); buildPaRx(); loadVoices(); loadNhac(); mauSet(MAU);
   $('script').value = localStorage.getItem('hdvt_script') || '';
   $('hotText').value = localStorage.getItem('hdvt_hot') || '';
-  $('phone').value = localStorage.getItem('hdvt_contact') || 'Hotline/Zalo: 0912 434 666';
+  $('phone').value = localStorage.getItem('hdvt_contact') || '';
   $('cta').checked = localStorage.getItem('hdvt_cta') !== '0';
   preview();
   const j = localStorage.getItem('hdvt_job'); if (j) watch(j);

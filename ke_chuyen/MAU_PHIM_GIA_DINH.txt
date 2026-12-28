@@ -1,0 +1,46 @@
+TÊN: Vợ đi vắng ba ngày, tôi mới hiểu
+KIỂU: phim
+NHẠC: nhẹ
+
+CẢNH: bến xe khách | Nam, Lan
+[Lan: kéo vali, cười]
+Lan (cười): Em về ngoại ba ngày, anh lo được không?
+[Nam: vẫy tay, cười]
+Nam (cười): Ba ngày thì có gì đâu!
+KỂ: Tôi nói câu ấy, *rất to*.
+
+CẢNH: bếp nhà quê | Nam
+[Nam: nấu ăn, lo]
+KỂ: Ngày đầu, tôi nấu cơm quên bấm nút.
+
+CẢNH: chợ dân sinh | Nam
+[Nam: đi bộ lại gần, lo]
+KỂ: Ra chợ, tôi không biết nhà mình hay mua rau của ai.
+
+CẢNH: cổng trường cấp ba, chiều | Nam
+[Nam: đi xe máy lại gần, mệt]
+KỂ: Ngày thứ hai, tôi đón con muộn nửa tiếng.
+
+CẢNH: sân nhà quê | Nam
+[Nam: phơi quần áo, mệt]
+KỂ: Ngày thứ ba, tôi phơi chăn thì trời đổ mưa.
+
+CẢNH: phòng khách, đêm | Nam
+[Nam: ngồi gục, mệt]
+KỂ: Tối ấy tôi ngồi xuống, lần đầu trong ngày.
+KỂ: Tôi nhớ mình từng hỏi vợ, ở nhà *có làm gì đâu*.
+
+CẢNH: phòng khách, đêm + sân nhà quê, đêm | Nam, Lan
+[Nam: gọi điện, buồn]
+[Lan: gọi điện]
+Lan (ấm áp): Ba ngày có gì không anh?
+Nam (lo, chốt): Có. Có rất nhiều.
+
+CẢNH: bến xe khách, chiều | Nam, Lan
+[Nam: vẫy tay, cười]
+KỂ: Tôi ra bến xe đón, sớm hẳn một tiếng.
+Lan (ngạc nhiên): Sao hôm nay anh đến sớm thế?
+[Nam: kéo vali đi, cười]
+KỂ: Tôi xách vali. Hóa ra đến cái vali cũng nặng.
+
+KẾT: Ở nhà mà, | có làm gì đâu. | Việc nào ở nhà bạn không ai thấy?
