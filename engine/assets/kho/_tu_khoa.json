@@ -2570,16 +2570,6 @@
   ],
   "lo": 70
  },
- "chuyen_truong_mang_thung_do": {
-  "ten": "Chuyển trường mang thùng đồ",
-  "tu_khoa": [
-   "chuyển trường",
-   "thùng đồ",
-   "chuyển nơi học",
-   "sinh viên"
-  ],
-  "lo": 71
- },
  "xin_nghi_hoc_tam_thoi": {
   "ten": "Xin nghỉ học tạm thời",
   "tu_khoa": [
