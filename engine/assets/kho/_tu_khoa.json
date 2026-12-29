@@ -429,5 +429,51 @@
    "cùng nhau gánh vác"
   ],
   "moi": true
+ },
+ "ong_ba_nam_tay_di_dao": {
+  "ten": "ông bà nắm tay đi dạo",
+  "tu_khoa": [
+   "ông bà nắm tay đi dạo",
+   "bên nhau lâu dài",
+   "đầu bạc răng long",
+   "trọn đời",
+   "nhiều năm chung sống"
+  ],
+  "moi": true
+ },
+ "cham_soc_me_gia_om": {
+  "ten": "chăm sóc mẹ già ốm",
+  "tu_khoa": [
+   "chăm sóc mẹ già ốm",
+   "cha mẹ đau ốm",
+   "chăm sóc cha mẹ",
+   "hiếu thảo",
+   "đau ốm",
+   "báo hiếu"
+  ],
+  "moi": true
+ },
+ "chong_ve_nha_con_ra_don": {
+  "ten": "chồng về nhà con ra đón",
+  "tu_khoa": [
+   "chồng về nhà con ra đón",
+   "trở về nhà",
+   "về nhà",
+   "con đón",
+   "tổ ấm"
+  ],
+  "moi": true
+ },
+ "vo_lang_nghe_chong": {
+  "ten": "vợ lắng nghe chồng",
+  "tu_khoa": [
+   "vợ lắng nghe chồng",
+   "lắng nghe",
+   "thấu hiểu",
+   "an ủi",
+   "động viên",
+   "đồng cảm"
+  ],
+  "moi": true
  }
 }
