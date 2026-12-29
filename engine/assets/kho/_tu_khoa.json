@@ -384,5 +384,50 @@
    "dối trá"
   ],
   "moi": true
+ },
+ "chong_tang_qua_vo": {
+  "ten": "chồng tặng quà vợ",
+  "tu_khoa": [
+   "chồng tặng quà vợ",
+   "món quà",
+   "tặng quà",
+   "bất ngờ",
+   "ngày mới yêu"
+  ],
+  "moi": true
+ },
+ "vo_dua_nuoc_cho_chong": {
+  "ten": "vợ đưa nước cho chồng",
+  "tu_khoa": [
+   "vợ đưa nước cho chồng",
+   "cảm ơn",
+   "lời cảm ơn",
+   "biết ơn",
+   "quan tâm"
+  ],
+  "moi": true
+ },
+ "chong_tu_choi_cam_do": {
+  "ten": "chồng từ chối cám dỗ",
+  "tu_khoa": [
+   "chồng từ chối cám dỗ",
+   "cám dỗ",
+   "từ chối",
+   "người thứ ba",
+   "người mới",
+   "giới hạn"
+  ],
+  "moi": true
+ },
+ "vo_chong_cung_lam_viec_nha": {
+  "ten": "vợ chồng cùng làm việc nhà",
+  "tu_khoa": [
+   "vợ chồng cùng làm việc nhà",
+   "việc nhà",
+   "san sẻ",
+   "chia sẻ gánh nặng",
+   "cùng nhau gánh vác"
+  ],
+  "moi": true
  }
 }
