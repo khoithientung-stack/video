@@ -521,5 +521,51 @@
    "lạc đường"
   ],
   "moi": true
+ },
+ "lo_muc_va_ngon_den": {
+  "ten": "lọ mực và ngọn đèn",
+  "tu_khoa": [
+   "lọ mực và ngọn đèn",
+   "gần mực",
+   "gần đèn",
+   "ảnh hưởng",
+   "môi trường"
+  ],
+  "moi": true
+ },
+ "be_gai_bi_bo_be": {
+  "ten": "bé gái bị bỏ bê",
+  "tu_khoa": [
+   "bé gái bị bỏ bê",
+   "bỏ bê",
+   "vô tâm",
+   "vô trách nhiệm",
+   "đứa trẻ",
+   "con buồn"
+  ],
+  "moi": true
+ },
+ "uong_tra_cung_ban_tot": {
+  "ten": "uống trà cùng bạn tốt",
+  "tu_khoa": [
+   "uống trà cùng bạn tốt",
+   "bạn hiền",
+   "tri kỷ",
+   "bạn chân thành",
+   "tình bạn"
+  ],
+  "moi": true
+ },
+ "hai_loi_sang_toi": {
+  "ten": "hai lối sáng tối",
+  "tu_khoa": [
+   "hai lối sáng tối",
+   "lựa chọn",
+   "ngã rẽ",
+   "bóng tối",
+   "ánh sáng",
+   "con đường"
+  ],
+  "moi": true
  }
 }
