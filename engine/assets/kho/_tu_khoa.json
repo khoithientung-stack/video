@@ -475,5 +475,51 @@
    "đồng cảm"
   ],
   "moi": true
+ },
+ "ban_be_ru_re_nhau": {
+  "ten": "bạn bè rủ rê nhậu",
+  "tu_khoa": [
+   "bạn bè rủ rê nhậu",
+   "nhậu",
+   "rủ rê",
+   "bạn bè",
+   "cuộc vui",
+   "bia rượu"
+  ],
+  "moi": true
+ },
+ "ban_xau_thi_tham_xui_giuc": {
+  "ten": "bạn xấu thì thầm xúi giục",
+  "tu_khoa": [
+   "bạn xấu thì thầm xúi giục",
+   "xúi giục",
+   "lời xúi",
+   "bạn xấu",
+   "vô hại"
+  ],
+  "moi": true
+ },
+ "chong_roi_nhom_ban_xau": {
+  "ten": "chồng rời nhóm bạn xấu",
+  "tu_khoa": [
+   "chồng rời nhóm bạn xấu",
+   "giữ khoảng cách",
+   "tránh xa",
+   "hòa nhập",
+   "rời xa"
+  ],
+  "moi": true
+ },
+ "ban_tot_khuyen_ve_nha": {
+  "ten": "bạn tốt khuyên về nhà",
+  "tu_khoa": [
+   "bạn tốt khuyên về nhà",
+   "bạn tốt",
+   "khuyên nhủ",
+   "nhắc nhở",
+   "quay về",
+   "lạc đường"
+  ],
+  "moi": true
  }
 }
