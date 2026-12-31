@@ -567,5 +567,49 @@
    "con đường"
   ],
   "moi": true
+ },
+ "ca_nha_ngam_phao_hoa": {
+  "ten": "cả nhà ngắm pháo hoa",
+  "tu_khoa": [
+   "cả nhà ngắm pháo hoa",
+   "pháo hoa",
+   "giao thừa",
+   "năm mới",
+   "chào năm mới"
+  ],
+  "moi": true
+ },
+ "ba_the_he_sum_hop": {
+  "ten": "ba thế hệ sum họp",
+  "tu_khoa": [
+   "ba thế hệ sum họp",
+   "đại gia đình",
+   "đoàn viên",
+   "ba thế hệ",
+   "mâm cơm tất niên"
+  ],
+  "moi": true
+ },
+ "ve_que_ong_ba_don": {
+  "ten": "về quê ông bà đón",
+  "tu_khoa": [
+   "về quê ông bà đón",
+   "về quê",
+   "đoàn tụ",
+   "xa nhà",
+   "xa quê"
+  ],
+  "moi": true
+ },
+ "ca_nha_cam_hoa_dao": {
+  "ten": "cả nhà cắm hoa đào",
+  "tu_khoa": [
+   "cả nhà cắm hoa đào",
+   "hoa đào",
+   "ngày tết",
+   "đón tết",
+   "mùa xuân"
+  ],
+  "moi": true
  }
 }
