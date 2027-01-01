@@ -655,5 +655,264 @@
    "nhẹ nhàng"
   ],
   "moi": true
+ },
+ "chong_met_moi_lam_viec": {
+  "ten": "chồng mệt mỏi làm việc",
+  "tu_khoa": [
+   "chồng mệt mỏi làm việc",
+   "áp lực công việc",
+   "làm việc khuya",
+   "kiệt sức",
+   "mưu sinh"
+  ],
+  "moi": true
+ },
+ "chong_mat_ngu": {
+  "ten": "chồng mất ngủ",
+  "tu_khoa": [
+   "chồng mất ngủ",
+   "mất ngủ",
+   "trằn trọc",
+   "thức trắng",
+   "đêm dài"
+  ],
+  "moi": true
+ },
+ "vo_chong_gian_khong_nhin_nhau": {
+  "ten": "vợ chồng giận không nhìn nhau",
+  "tu_khoa": [
+   "vợ chồng giận không nhìn nhau",
+   "không nhìn mặt",
+   "giận dỗi",
+   "bất đồng",
+   "khoảng cách"
+  ],
+  "moi": true
+ },
+ "chong_ngoi_tram_tu": {
+  "ten": "chồng ngồi trầm tư",
+  "tu_khoa": [
+   "chồng ngồi trầm tư",
+   "trầm tư",
+   "suy nghĩ",
+   "nỗi lòng",
+   "gánh nặng"
+  ],
+  "moi": true
+ },
+ "chong_dat_ganh_nang_xuong": {
+  "ten": "chồng đặt gánh nặng xuống",
+  "tu_khoa": [
+   "chồng đặt gánh nặng xuống",
+   "đặt xuống",
+   "trút bỏ",
+   "nhẹ lòng",
+   "thở phào"
+  ],
+  "moi": true
+ },
+ "chong_buong_chiec_la": {
+  "ten": "chồng buông chiếc lá",
+  "tu_khoa": [
+   "chồng buông chiếc lá",
+   "buông bỏ",
+   "buông tay",
+   "để gió cuốn đi",
+   "tha thứ"
+  ],
+  "moi": true
+ },
+ "vo_chong_tro_chuyen_vui": {
+  "ten": "vợ chồng trò chuyện vui",
+  "tu_khoa": [
+   "vợ chồng trò chuyện vui",
+   "trò chuyện",
+   "chia sẻ",
+   "tâm sự vợ chồng",
+   "hỏi thăm"
+  ],
+  "moi": true
+ },
+ "vo_chong_han_gan_trai_tim": {
+  "ten": "vợ chồng hàn gắn trái tim",
+  "tu_khoa": [
+   "vợ chồng hàn gắn trái tim",
+   "hàn gắn",
+   "chữa lành",
+   "sửa chữa",
+   "xây dựng lại"
+  ],
+  "moi": true
+ },
+ "con_trai_di_dao_cung_bo": {
+  "ten": "con trai đi dạo cùng bố",
+  "tu_khoa": [
+   "con trai đi dạo cùng bố",
+   "cha già",
+   "bố già",
+   "ở bên cha",
+   "dành thời gian cho cha mẹ"
+  ],
+  "moi": true
+ },
+ "con_dau_chai_toc_cho_me": {
+  "ten": "con dâu chải tóc cho mẹ",
+  "tu_khoa": [
+   "con dâu chải tóc cho mẹ",
+   "mẹ già",
+   "con dâu",
+   "mẹ chồng",
+   "chăm mẹ"
+  ],
+  "moi": true
+ },
+ "bo_doc_sach_cho_con": {
+  "ten": "bố đọc sách cho con",
+  "tu_khoa": [
+   "bố đọc sách cho con",
+   "dạy con",
+   "đọc sách cho con",
+   "ở bên con",
+   "tuổi thơ"
+  ],
+  "moi": true
+ },
+ "ca_nha_om_nhau": {
+  "ten": "cả nhà ôm nhau",
+  "tu_khoa": [
+   "cả nhà ôm nhau",
+   "ôm nhau",
+   "yêu thương",
+   "gia đình hạnh phúc",
+   "ấm áp"
+  ],
+  "moi": true
+ },
+ "chong_di_bo_don_nang": {
+  "ten": "chồng đi bộ đón nắng",
+  "tu_khoa": [
+   "chồng đi bộ đón nắng",
+   "ánh nắng ban mai",
+   "vận động",
+   "sống khỏe"
+  ],
+  "moi": true
+ },
+ "chong_uong_tra_doc_sach": {
+  "ten": "chồng uống trà đọc sách",
+  "tu_khoa": [
+   "chồng uống trà đọc sách",
+   "uống trà",
+   "sống chậm",
+   "thảnh thơi",
+   "yên tĩnh"
+  ],
+  "moi": true
+ },
+ "chong_an_com_ngon_mieng": {
+  "ten": "chồng ăn cơm ngon miệng",
+  "tu_khoa": [
+   "chồng ăn cơm ngon miệng",
+   "ăn uống điều độ",
+   "ăn đúng giờ",
+   "bữa ăn"
+  ],
+  "moi": true
+ },
+ "chong_soi_guong": {
+  "ten": "chồng soi gương",
+  "tu_khoa": [
+   "chồng soi gương",
+   "nhìn lại mình",
+   "tự hỏi",
+   "chính mình",
+   "lòng tự trọng"
+  ],
+  "moi": true
+ },
+ "bo_ve_con_chay_ra_om": {
+  "ten": "bố về con chạy ra ôm",
+  "tu_khoa": [
+   "bố về con chạy ra ôm",
+   "đi làm về",
+   "mừng bố về",
+   "mong bố về"
+  ],
+  "moi": true
+ },
+ "dai_gia_dinh_an_com": {
+  "ten": "đại gia đình ăn cơm",
+  "tu_khoa": [
+   "đại gia đình ăn cơm",
+   "cơm sum họp",
+   "ông bà cha mẹ",
+   "quây quần"
+  ],
+  "moi": true
+ },
+ "ca_nha_nam_tay_di_dao": {
+  "ten": "cả nhà nắm tay đi dạo",
+  "tu_khoa": [
+   "cả nhà nắm tay đi dạo",
+   "nắm tay",
+   "đồng hành",
+   "cùng nhau bước"
+  ],
+  "moi": true
+ },
+ "ca_nha_nhin_binh_minh": {
+  "ten": "cả nhà nhìn bình minh",
+  "tu_khoa": [
+   "cả nhà nhìn bình minh",
+   "bình minh",
+   "tương lai",
+   "hy vọng",
+   "phía trước"
+  ],
+  "moi": true
+ },
+ "chong_nhin_nang_qua_cua_so": {
+  "ten": "chồng nhìn nắng qua cửa sổ",
+  "tu_khoa": [
+   "chồng nhìn nắng qua cửa sổ",
+   "khởi đầu mới",
+   "năm mới bắt đầu",
+   "nhìn ra cửa sổ",
+   "đón nắng"
+  ],
+  "moi": true
+ },
+ "tien_bac_hay_gia_dinh": {
+  "ten": "tiền bạc hay gia đình",
+  "tu_khoa": [
+   "tiền bạc hay gia đình",
+   "tiền bạc hay",
+   "giàu sang",
+   "đánh đổi",
+   "điều quan trọng nhất"
+  ],
+  "moi": true
+ },
+ "chong_nang_niu_trai_tim": {
+  "ten": "chồng nâng niu trái tim",
+  "tu_khoa": [
+   "chồng nâng niu trái tim",
+   "yêu thương bản thân",
+   "trân trọng chính mình",
+   "trái tim tử tế",
+   "lòng tốt"
+  ],
+  "moi": true
+ },
+ "chong_ngoi_thien_tren_co": {
+  "ten": "chồng ngồi thiền trên cỏ",
+  "tu_khoa": [
+   "chồng ngồi thiền trên cỏ",
+   "bình an",
+   "an nhiên",
+   "tĩnh tâm",
+   "thiền"
+  ],
+  "moi": true
  }
 }
