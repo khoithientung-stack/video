@@ -611,5 +611,49 @@
    "mùa xuân"
   ],
   "moi": true
+ },
+ "vo_doc_sach_thu_thai": {
+  "ten": "vợ đọc sách thư thái",
+  "tu_khoa": [
+   "vợ đọc sách thư thái",
+   "đọc sách",
+   "nghỉ ngơi",
+   "thư thái",
+   "yêu bản thân"
+  ],
+  "moi": true
+ },
+ "chong_di_bo_nang_som": {
+  "ten": "chồng đi bộ nắng sớm",
+  "tu_khoa": [
+   "chồng đi bộ nắng sớm",
+   "đi bộ",
+   "tập thể dục",
+   "sức khỏe",
+   "rèn luyện"
+  ],
+  "moi": true
+ },
+ "vo_ngu_ngon": {
+  "ten": "vợ ngủ ngon",
+  "tu_khoa": [
+   "vợ ngủ ngon",
+   "giấc ngủ",
+   "ngủ ngon",
+   "ngủ đủ giấc",
+   "bình yên"
+  ],
+  "moi": true
+ },
+ "vo_vuon_vai_buoi_sang": {
+  "ten": "vợ vươn vai buổi sáng",
+  "tu_khoa": [
+   "vợ vươn vai buổi sáng",
+   "buổi sáng",
+   "thức dậy",
+   "ngày mới",
+   "nhẹ nhàng"
+  ],
+  "moi": true
  }
 }
