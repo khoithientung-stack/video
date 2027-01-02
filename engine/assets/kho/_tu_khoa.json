@@ -914,5 +914,256 @@
    "thiền"
   ],
   "moi": true
+ },
+ "vo_khoc_nhin_dien_thoai": {
+  "ten": "vợ khóc nhìn điện thoại",
+  "tu_khoa": [
+   "vợ khóc nhìn điện thoại",
+   "phát hiện ngoại tình",
+   "sốc",
+   "bàng hoàng"
+  ],
+  "moi": true
+ },
+ "vo_soi_guong_buon": {
+  "ten": "vợ soi gương buồn",
+  "tu_khoa": [
+   "vợ soi gương buồn",
+   "thua kém",
+   "tự ti",
+   "so sánh",
+   "đứng trước gương"
+  ],
+  "moi": true
+ },
+ "vo_om_goi_khoc": {
+  "ten": "vợ ôm gối khóc",
+  "tu_khoa": [
+   "vợ ôm gối khóc",
+   "đau lòng",
+   "khóc một mình",
+   "tổn thương sâu"
+  ],
+  "moi": true
+ },
+ "vo_nhin_anh_cuoi": {
+  "ten": "vợ nhìn ảnh cưới",
+  "tu_khoa": [
+   "vợ nhìn ảnh cưới",
+   "ảnh cưới",
+   "thanh xuân",
+   "lời thề",
+   "ngày cưới"
+  ],
+  "moi": true
+ },
+ "vo_nau_an": {
+  "ten": "vợ nấu ăn",
+  "tu_khoa": [
+   "vợ nấu ăn",
+   "nấu ăn",
+   "chăm sóc gia đình",
+   "bếp núc",
+   "vun vén"
+  ],
+  "moi": true
+ },
+ "me_day_con_hoc": {
+  "ten": "mẹ dạy con học",
+  "tu_khoa": [
+   "mẹ dạy con học",
+   "nuôi con",
+   "dạy con học",
+   "học bài",
+   "kèm con học"
+  ],
+  "moi": true
+ },
+ "vo_lo_so_sach_chi_tieu": {
+  "ten": "vợ lo sổ sách chi tiêu",
+  "tu_khoa": [
+   "vợ lo sổ sách chi tiêu",
+   "tiền học",
+   "tiền nhà",
+   "khoản chi",
+   "chi tiêu gia đình"
+  ],
+  "moi": true
+ },
+ "vo_ngoi_cho_ben_mam_com": {
+  "ten": "vợ ngồi chờ bên mâm cơm",
+  "tu_khoa": [
+   "vợ ngồi chờ bên mâm cơm",
+   "ngồi chờ",
+   "cơm nguội",
+   "không về ăn cơm"
+  ],
+  "moi": true
+ },
+ "chong_ca_phe_voi_nguoi_khac": {
+  "ten": "chồng cà phê với người khác",
+  "tu_khoa": [
+   "chồng cà phê với người khác",
+   "cô ấy",
+   "người phụ nữ ấy",
+   "mối quan hệ bên ngoài",
+   "ngọt ngào",
+   "cảm giác mới lạ"
+  ],
+  "moi": true
+ },
+ "me_con_don_nha": {
+  "ten": "mẹ con dọn nhà",
+  "tu_khoa": [
+   "mẹ con dọn nhà",
+   "dọn nhà",
+   "nhà cửa",
+   "lau dọn"
+  ],
+  "moi": true
+ },
+ "chong_lo_lang_nhin_dien_thoai": {
+  "ten": "chồng lo lắng nhìn điện thoại",
+  "tu_khoa": [
+   "chồng lo lắng nhìn điện thoại",
+   "bị phát hiện",
+   "sợ lộ",
+   "lén lút"
+  ],
+  "moi": true
+ },
+ "binh_nut_vo": {
+  "ten": "bình nứt vỡ",
+  "tu_khoa": [
+   "bình nứt vỡ",
+   "rạn nứt",
+   "đổ vỡ",
+   "vết nứt"
+  ],
+  "moi": true
+ },
+ "vo_binh_tinh_dat_dien_thoai": {
+  "ten": "vợ bình tĩnh đặt điện thoại",
+  "tu_khoa": [
+   "vợ bình tĩnh đặt điện thoại",
+   "hãy bình tĩnh",
+   "giữ bình tĩnh",
+   "hít thở sâu"
+  ],
+  "moi": true
+ },
+ "vo_gio_tay_dat_gioi_han": {
+  "ten": "vợ giơ tay đặt giới hạn",
+  "tu_khoa": [
+   "vợ giơ tay đặt giới hạn",
+   "đặt giới hạn",
+   "dừng lại",
+   "không chấp nhận",
+   "nói không"
+  ],
+  "moi": true
+ },
+ "chong_giai_thich_voi_vo": {
+  "ten": "chồng giải thích với vợ",
+  "tu_khoa": [
+   "chồng giải thích với vợ",
+   "giải thích",
+   "thú nhận",
+   "thành thật đối diện"
+  ],
+  "moi": true
+ },
+ "chong_cui_dau_hoi_loi": {
+  "ten": "chồng cúi đầu hối lỗi",
+  "tu_khoa": [
+   "chồng cúi đầu hối lỗi",
+   "cúi đầu",
+   "hối hận",
+   "ăn năn"
+  ],
+  "moi": true
+ },
+ "me_om_con_vo_ve": {
+  "ten": "mẹ ôm con vỗ về",
+  "tu_khoa": [
+   "mẹ ôm con vỗ về",
+   "bảo vệ con",
+   "vỗ về",
+   "che chở con"
+  ],
+  "moi": true
+ },
+ "vo_lam_viec_tu_chu": {
+  "ten": "vợ làm việc tự chủ",
+  "tu_khoa": [
+   "vợ làm việc tự chủ",
+   "tài chính",
+   "chủ động",
+   "tự lập",
+   "sự nghiệp"
+  ],
+  "moi": true
+ },
+ "vo_tam_su_voi_me": {
+  "ten": "vợ tâm sự với mẹ",
+  "tu_khoa": [
+   "vợ tâm sự với mẹ",
+   "người đáng tin cậy",
+   "tâm sự với mẹ",
+   "cần giúp đỡ",
+   "nhà ngoại"
+  ],
+  "moi": true
+ },
+ "me_con_an_com_cung_ong_ba": {
+  "ten": "mẹ con ăn cơm cùng ông bà",
+  "tu_khoa": [
+   "mẹ con ăn cơm cùng ông bà",
+   "bên ông bà",
+   "về nhà ngoại",
+   "ăn cơm cùng ông bà"
+  ],
+  "moi": true
+ },
+ "vo_doc_sach_uong_tra": {
+  "ten": "vợ đọc sách uống trà",
+  "tu_khoa": [
+   "vợ đọc sách uống trà",
+   "sống vì mình",
+   "một mình bình yên",
+   "tận hưởng"
+  ],
+  "moi": true
+ },
+ "vo_di_dao_cong_vien": {
+  "ten": "vợ đi dạo công viên",
+  "tu_khoa": [
+   "vợ đi dạo công viên",
+   "bước tiếp",
+   "đi dạo",
+   "tự do"
+  ],
+  "moi": true
+ },
+ "vo_soi_guong_mim_cuoi": {
+  "ten": "vợ soi gương mỉm cười",
+  "tu_khoa": [
+   "vợ soi gương mỉm cười",
+   "giá trị của mình",
+   "tự tin",
+   "tin vào bản thân",
+   "phẩm giá"
+  ],
+  "moi": true
+ },
+ "me_con_nhin_binh_minh": {
+  "ten": "mẹ con nhìn bình minh",
+  "tu_khoa": [
+   "mẹ con nhìn bình minh",
+   "mẹ con bước tiếp",
+   "ngày mai",
+   "tương lai của con"
+  ],
+  "moi": true
  }
 }
